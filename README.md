@@ -1,29 +1,22 @@
-**简体中文** | [English](README-EN.md) | [繁體中文](README-ZH_TW.md)
+# PCL Refined Launcher
 
-<div align="center">
+![Stars](https://img.shields.io/github/stars/paocai159/PCL-Refined-Launcher?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+PHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1MS43NTEgMCAwIDEtMS4wODguNzkxTDggMTIuMzQ3bC0zLjc2NiAxLjk4YS43NS43NSAwIDAgMS0xLjA4OC0uNzlsLjcyLTQuMTk0TC44MTggNi4zNzRhLjc1Ljc1IDAgMCAxIC40MTYtMS4yOGw0LjIxLS42MTFMNy4zMjcuNjY4QS43NS43NSAwIDAgMSA4IC4yNVoiIGZpbGw9IiNlYWM1NGYiLz48L3N2Zz4=&logoSize=auto&label=Stars&labelColor=444444&color=eac54f
+)
+[![Issues](https://img.shields.io/github/issues/paocai159/PCL-Refined-Launcher?style=flat&label=Issues&labelColor=444444&color=1F883D)](https://github.com/paocai159/PCL-Refined-Launcher/issues)
+[![哔哩哔哩](https://img.shields.io/badge/主页-BiliBili-00A4DB?style=flat&labelColor=444444&logo=bilibili&logoSize=auto)](https://space.bilibili.com/3493120429787881?spm_id_from=333.1007.0.0)
 
-<img src="PCL.Shion/Assets/Images/icon.png" alt="Logo" width="80" height="80">
+<br/>
 
-# PCL 詩音（Shion）
+### 相关资源
+- [PCL Refined Launcher 下载](https://gitee.com/paocai159/PCL-Refined-Launcher/releases#)：下载可免费使用的正式版 PCL！
+- [PCL Refined Launcher 功能投票](https://github.com/paocai159/PCL-Refined-Launcher/discussions/categories/%E6%8A%95%E7%A5%A8)：来参加投票吧，开发者会优先处理票数较高的项目！
+- [帮助文档库](https://github.com/LTCatt/PCL2Help)：PCL 内置帮助文档的存储库
 
-[![Stars](https://img.shields.io/github/stars/OrihaWeave/PCL-Shion?style=for-the-badge&label=stars&labelColor=444444&color=eac54f&logo=github)](https://github.com/OrihaWeave/PCL-Shion/)
-[![Last commit](https://img.shields.io/github/last-commit/OrihaWeave/PCL-Shion/dev?style=for-the-badge&label=last%20commit&labelColor=444444&logo=github)](https://github.com/OrihaWeave/PCL-Shion/commits/dev)
-[![Issues](https://img.shields.io/github/issues/OrihaWeave/PCL-Shion?style=for-the-badge&label=issues&labelColor=444444&color=1F883D&logo=github)](https://github.com/OrihaWeave/PCL-Shion/issues)
-[![Pull requests](https://img.shields.io/github/issues-pr/OrihaWeave/PCL-Shion?style=for-the-badge&label=pull%20requests&labelColor=444444&color=1F883D&logo=github)](https://github.com/OrihaWeave/PCL-Shion/pulls)
 
-[下载](https://github.com/OrihaWeave/PCL-Shion/releases) |
-[提交问题或建议](https://github.com/OrihaWeave/PCL-Shion/issues/new/choose) |
-[Discord 社区](https://discord.gg/rvF5tW8cj) |
-[贡献指南](CONTRIBUTING.md)
+  
+PCL Refined Launcher 2 是基于 [PCL 社区版（PCL CE）](https://github.com/PCL-Community/PCL-CE) 独立进行二次开发的**第三方修改版**，PCL CE 又源自龙腾猫跃的 [Plain Craft Launcher](https://github.com/Meloong-Git/PCL)。
 
-</div>
-
-PCL 詩音（Shion）是基于 [PCL 社区版（PCL CE）](https://github.com/PCL-Community/PCL-CE) 独立进行二次开发的**第三方修改版**，PCL CE 又源自龙腾猫跃的 [Plain Craft Launcher](https://github.com/Meloong-Git/PCL)。
-
-本项目与 PCL 官方、PCL CE 社区均无隶属关系，**请不要向官方仓库或 PCL CE 社区反馈本项目的问题**，有问题请在 [本仓库的 Issues](https://github.com/OrihaWeave/PCL-Shion/issues) 提出。
-
-> [!WARNING]
-> 本项目正处于**密集开发阶段**，功能和界面变动频繁，可能出现不稳定的情况。
+本项目与 PCL 官方、PCL CE 社区均无隶属关系，**请不要向官方仓库或 PCL CE 社区反馈本项目的问题**，有问题请在 [本仓库的 Issues]([https://github.com/paocai159/PCL-Refined-Launcher/issues) 提出
 
 ## ✨ 与 PCL CE 的不同
 
@@ -31,7 +24,7 @@ PCL 詩音（Shion）是基于 [PCL 社区版（PCL CE）](https://github.com/PC
 
 上游 PCL CE 在 [#3673](https://github.com/PCL-Community/PCL-CE/pull/3673) 和 [#3676](https://github.com/PCL-Community/PCL-CE/pull/3676) 中，根据系统地区、时区和语言判断用户是否位于中国大陆，并据此禁用 Minecraft 本体、整合包的下载、安装与补全。
 
-PCL 詩音已完整移除这套限制，所有地区的用户都可以正常使用下载与安装功能。**我们承诺不会重新引入任何基于地区的功能限制。**
+PCL Refined Launcher/PCL Refined Launcher 2已完整移除这套限制，所有地区的用户都可以正常使用下载与安装功能。**我们承诺不会重新引入任何基于地区的功能限制。**
 
 ### 🚀 锐意开发，欢迎新功能建议
 
@@ -110,10 +103,3 @@ dotnet test PCL.Shion.Test/PCL.Shion.Test.csproj -c Release
 - [龙腾猫跃](https://github.com/LTCatt) 与 [Plain Craft Launcher](https://github.com/Meloong-Git/PCL)：PCL 的原作者与原项目。[赞助龙腾猫跃](https://afdian.com/a/LTCat)
 - [PCL-Community](https://github.com/PCL-Community) 与 [PCL CE](https://github.com/PCL-Community/PCL-CE)：本项目所基于的社区版及其全体贡献者。
 
-## 🌟 统计数据
-
-[![Star History Chart](https://api.star-history.com/svg?repos=OrihaWeave/PCL-Shion&type=Date)](https://www.star-history.com/#OrihaWeave/PCL-Shion&Date)
-
-## ❤️ 贡献者
-
-[![](https://contrib.rocks/image?repo=OrihaWeave/PCL-Shion)](https://github.com/OrihaWeave/PCL-Shion/graphs/contributors)
